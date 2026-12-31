@@ -1,8 +1,8 @@
 # Midinho
 
-Versão atual: **1.1.0**
+Versão atual: **1.2.0**
 
 ## Download
 
-Baixe `Midinho-1.1.0-portatil.zip` na [release v1.1.0](https://github.com/clapmauricio/midinho/releases/tag/v1.1.0).
+Baixe `Midinho-1.2.0-portatil.zip` na [release v1.2.0](https://github.com/clapmauricio/midinho/releases/tag/v1.2.0).
 
