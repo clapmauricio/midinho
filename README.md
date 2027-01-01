@@ -1,22 +1,22 @@
 # Midinho
 
-Versão atual: **1.5.0**
+Versão atual: **1.6.0**
 
 O Midinho é um sintetizador General MIDI portátil para Windows: conecte um teclado MIDI (ou use o teclado do computador) e toque com os 128 instrumentos General MIDI, bateria, metrônomo e muito mais. Não precisa instalar nada — é só baixar, extrair e executar. A configuração fica na pasta do programa.
 
 ## Download
 
-Baixe `Midinho-1.5.0-portatil.zip` na [release v1.5.0](https://github.com/clapmauricio/midinho/releases/tag/v1.5.0).
+Baixe `Midinho-1.6.0-portatil.zip` na [release v1.6.0](https://github.com/clapmauricio/midinho/releases/tag/v1.6.0).
 
-## Novidades da versão 1.5.0
+## Novidades da versão 1.6.0
 
-- Latência de 30 ms
-- Painel de soundfonts
-- Atualizador que instala a nova versão
+- Mensagens
+- Metrônomo
+- Entrada MIDI
 
 ## Como usar
 
-1. Baixe o arquivo **Midinho-1.5.0-portatil.zip** na release acima.
+1. Baixe o arquivo **Midinho-1.6.0-portatil.zip** na release acima.
 2. Extraia o ZIP para uma pasta.
 3. Execute **Midinho.exe**.
 4. Conecte o teclado MIDI e toque.
@@ -25,6 +25,8 @@ Baixe `Midinho-1.5.0-portatil.zip` na [release v1.5.0](https://github.com/clapma
 
 - 128 instrumentos General MIDI e bateria
 - Teclado MIDI (USB) ou teclado do computador
+- Entrada MIDI
+- Mensagens
 - Painel de soundfonts
 - Metrônomo
 - Atualizador integrado, que instala a nova versão
